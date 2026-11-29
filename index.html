@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Copilot além do Office</title>
+<meta name="description" content="Curso prático de Microsoft 365 Copilot para profissionais de qualquer área: pesquisa, análise, Workspaces, agentes, conectores e trabalho delegado.">
+<link rel="canonical" href="https://alemdooffice.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alemdooffice.com.br/">
+<meta property="og:title" content="Copilot além do Office">
+<meta property="og:description" content="Do pedido ao trabalho delegado: pesquisa, análise, Workspaces, agentes e conectores no Microsoft 365 Copilot.">
+<!--
+  COMO PREENCHER ESTA PÁGINA
+  Todo campo que ainda falta está marcado com class="preencher".
+  Procure por "preencher" no arquivo e troque o texto entre colchetes.
+  O botão de inscrição aponta para #inscricao. Quando tiver o link real,
+  troque o href dos elementos com data-link="inscricao".
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<style>
+  /* Layout: uma coluna editorial larga; a ementa é o centro da página, com uma barra de horas por módulo desenhada em escala. */
+  :root {
+    --bg: #f4f7f8;
+    --surface: #ffffff;
+    --ink: #14202b;
+    --muted: #51616f;
+    --line: #d7e0e5;
+    --accent: #0d7a69;
+    --accent-ink: #ffffff;
+    --accent-soft: #dcefeb;
+    --gap: #9a5f12;
+    --gap-soft: #fbf0dc;
+    --m1: #0d7a69; --m2: #1f6f99; --m3: #4d5fb3; --m4: #7a55a8; --m5: #a14f7e; --m6: #7d8b96; --m7: #14202b;
+    --f-display: "Sora", "Segoe UI", system-ui, sans-serif;
+    --f-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+    --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+    --wrap: 1080px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0e151b; --surface: #151f27; --ink: #e5edf2; --muted: #9db0bd; --line: #26343f;
+      --accent: #3cc2a8; --accent-ink: #06221d; --accent-soft: #143a34;
+      --gap: #f0b860; --gap-soft: #33280f;
+      --m1: #3cc2a8; --m2: #4aa8d8; --m3: #8796ea; --m4: #b08ae0; --m5: #dd86b6; --m6: #8fa0ad; --m7: #e5edf2;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0e151b; --surface: #151f27; --ink: #e5edf2; --muted: #9db0bd; --line: #26343f;
+    --accent: #3cc2a8; --accent-ink: #06221d; --accent-soft: #143a34;
+    --gap: #f0b860; --gap-soft: #33280f;
+    --m1: #3cc2a8; --m2: #4aa8d8; --m3: #8796ea; --m4: #b08ae0; --m5: #dd86b6; --m6: #8fa0ad; --m7: #e5edf2;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 1.0625rem/1.6 var(--f-body);
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+  h2 { font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.1rem); line-height: 1.2; font-weight: 600; }
+  h3 { font-size: 1.125rem; line-height: 1.3; font-weight: 600; }
+  p { margin: 0; }
+  a { color: var(--accent); }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+  .eyebrow {
+    font: 500 0.78rem/1.2 var(--f-mono);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+  }
+  .lead { color: var(--muted); max-width: 62ch; }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* Campos a preencher */
+  .preencher {
+    display: inline-block;
+    font: 500 0.92em/1.35 var(--f-mono);
+    color: var(--gap);
+    background: var(--gap-soft);
+    border: 1px dashed var(--gap);
+    border-radius: 6px;
+    padding: 0.05em 0.45em;
+  }
+
+  /* Topo */
+  .topbar { border-bottom: 1px solid var(--line); background: var(--bg); }
+  .topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; }
+  .brand { font: 600 1rem/1.2 var(--f-display); color: var(--ink); text-decoration: none; }
+  .brand span { color: var(--accent); }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5em;
+    font: 600 1rem/1 var(--f-display);
+    padding: 0.85em 1.3em;
+    border-radius: 10px;
+    text-decoration: none;
+    border: 1.5px solid var(--accent);
+    transition: transform .15s ease, background-color .15s ease;
+  }
+  .btn-primary { background: var(--accent); color: var(--accent-ink); }
+  .btn-ghost { background: transparent; color: var(--accent); }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-small { font-size: 0.9rem; padding: 0.6em 1em; }
+  @media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:hover { transform: none; } }
+
+  /* Hero */
+  .hero .wrap { padding-block: clamp(40px, 7vw, 88px) 40px; display: grid; gap: 28px; }
+  .hero h1 {
+    font-size: clamp(2.5rem, 1.4rem + 5vw, 4.6rem);
+    line-height: 1.02;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    max-width: 14ch;
+  }
+  .hero h1 em { font-style: normal; color: var(--accent); }
+  .hero .sub { font: 500 clamp(1.1rem, 1rem + 0.5vw, 1.3rem)/1.45 var(--f-body); max-width: 52ch; }
+  .hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+  .facts {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  }
+  .fact { padding: 18px 16px 18px 0; display: grid; gap: 4px; min-width: 0; }
+  .fact + .fact { padding-left: 16px; border-left: 1px solid var(--line); }
+  .fact b { font: 600 1.6rem/1.1 var(--f-display); }
+  .fact span { color: var(--muted); font-size: 0.95rem; }
+  @media (max-width: 640px) {
+    .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .fact:nth-child(3) { padding-left: 0; border-left: 0; }
+    .fact:nth-child(n+3) { border-top: 1px solid var(--line); }
+  }
+
+  /* Escada: do pedido ao trabalho delegado */
+  .ladder { padding-block: 8px 48px; }
+  .ladder ol {
+    list-style: none; margin: 16px 0 0; padding: 0;
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px;
+  }
+  .ladder li {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    padding: 14px; display: grid; gap: 6px; align-content: start; min-width: 0;
+    position: relative;
+  }
+  .ladder li::before {
+    content: ""; display: block; height: 4px; border-radius: 4px; background: var(--c);
+    width: calc(20% * var(--step));
+  }
+  .ladder li b { font: 600 1rem/1.25 var(--f-display); }
+  .ladder li span { color: var(--muted); font-size: 0.92rem; line-height: 1.4; }
+  .ladder .ends { display: flex; justify-content: space-between; gap: 16px; margin-top: 10px; font: 400 0.8rem/1.3 var(--f-mono); color: var(--muted); }
+  @media (max-width: 760px) { .ladder ol { grid-template-columns: minmax(0, 1fr); } .ladder .ends { display: none; } }
+
+  /* Seções */
+  section.block { padding-block: clamp(48px, 7vw, 80px); border-top: 1px solid var(--line); }
+  .head { display: grid; gap: 10px; margin-bottom: 28px; max-width: 70ch; }
+
+  .audience { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .audience article { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+  .audience p { color: var(--muted); }
+  .areas { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .areas > span:first-child { color: var(--muted); margin-right: 4px; }
+  .chip { font: 500 0.82rem/1 var(--f-mono); padding: 7px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--ink); }
+  @media (max-width: 760px) { .audience { grid-template-columns: minmax(0, 1fr); } }
+
+  .outcomes { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 40px; }
+  .outcomes li { break-inside: avoid; display: grid; grid-template-columns: 2.4rem minmax(0, 1fr); gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .outcomes li span { font: 500 0.85rem/1.9 var(--f-mono); color: var(--accent); }
+  @media (max-width: 760px) { .outcomes { columns: 1; } }
+
+  .diffs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
+  .diffs article { padding: 20px 0; border-bottom: 1px solid var(--line); display: grid; gap: 6px; min-width: 0; }
+  .diffs p { color: var(--muted); }
+  @media (max-width: 760px) { .diffs { grid-template-columns: minmax(0, 1fr); } }
+
+  /* Ementa */
+  .hours { margin-bottom: 32px; }
+  .hours .bar { display: flex; height: 44px; border-radius: 10px; overflow: hidden; gap: 2px; background: var(--line); }
+  .hours .seg {
+    flex: var(--h) 1 0; min-width: 0; background: var(--c); color: var(--bg);
+    display: flex; align-items: center; justify-content: center;
+    font: 600 0.85rem/1 var(--f-mono);
+  }
+  .hours .scale { display: flex; justify-content: space-between; margin-top: 6px; font: 400 0.78rem/1 var(--f-mono); color: var(--muted); }
+  .modules { display: grid; gap: 18px; }
+  .module { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .module header {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap;
+    padding: 16px 20px; border-bottom: 1px solid var(--line);
+    box-shadow: inset 4px 0 0 var(--c);
+  }
+  .module header h3 { display: flex; gap: 10px; align-items: baseline; }
+  .module header h3 small { font: 500 0.8rem/1 var(--f-mono); color: var(--c); }
+  .module header .num { font: 500 0.9rem/1 var(--f-mono); color: var(--muted); }
+  .module .tag { font: 500 0.72rem/1 var(--f-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 4px 8px; }
+  .lesson {
+    display: grid; grid-template-columns: 3.2rem minmax(0, 1fr) 3.4rem; gap: 12px;
+    padding: 14px 20px; align-items: baseline;
+  }
+  .lesson + .lesson { border-top: 1px solid var(--line); }
+  .lesson .n { font: 500 0.85rem/1.5 var(--f-mono); color: var(--muted); }
+  .lesson .t { display: grid; gap: 2px; min-width: 0; }
+  .lesson .t b { font: 600 1rem/1.35 var(--f-display); }
+  .lesson .t span { color: var(--muted); font-size: 0.96rem; }
+  .lesson .h { font: 500 0.9rem/1.5 var(--f-mono); text-align: right; font-variant-numeric: tabular-nums; }
+  @media (max-width: 520px) {
+    .lesson { grid-template-columns: 2.4rem minmax(0, 1fr); }
+    .lesson .h { grid-column: 2; text-align: left; color: var(--muted); }
+  }
+
+  /* Formato e pré-requisitos */
+  .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; }
+  @media (max-width: 760px) { .two { grid-template-columns: minmax(0, 1fr); } }
+  .rhythm { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 0; }
+  .rhythm li { display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .rhythm li span { font: 500 0.85rem/1.7 var(--f-mono); color: var(--accent); }
+  .reqs { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 12px; }
+  .reqs li { padding-left: 18px; position: relative; color: var(--ink); }
+  .reqs li::before { content: ""; position: absolute; left: 0; top: 0.65em; width: 7px; height: 7px; border-radius: 2px; background: var(--accent); }
+  .note { margin-top: 16px; padding: 14px 16px; border-radius: 10px; background: var(--accent-soft); font-size: 0.98rem; }
+
+  /* Turma */
+  .info { width: 100%; border-collapse: collapse; }
+  .info th, .info td { text-align: left; padding: 14px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .info th { font: 600 1rem/1.4 var(--f-display); width: 38%; padding-right: 16px; }
+  .side { display: grid; gap: 24px; align-content: start; }
+  .side article { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px; display: grid; gap: 10px; }
+
+  /* Chamada final */
+  .cta { border-top: 1px solid var(--line); }
+  .cta .wrap { padding-block: clamp(56px, 8vw, 96px); display: grid; gap: 20px; justify-items: start; }
+  .cta h2 { font-size: clamp(1.9rem, 1.2rem + 3vw, 3.2rem); line-height: 1.08; max-width: 18ch; }
+  .cta p { max-width: 60ch; color: var(--muted); font-size: 1.1rem; }
+  .cta .ctas { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .cta small { color: var(--muted); font-size: 0.95rem; }
+
+  footer { border-top: 1px solid var(--line); }
+  footer .wrap { padding-block: 24px; color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#topo">Copilot <span>além do Office</span></a>
+    <a class="btn btn-primary btn-small" href="#inscricao" data-link="inscricao">Quero me inscrever</a>
+  </div>
+</div>
+
+<main id="topo">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Curso de Microsoft 365 Copilot</p>
+      <h1>Copilot <em>além do Office</em></h1>
+      <p class="sub">Do pedido ao trabalho delegado: pesquisa, análise, Workspaces, agentes e conectores no Microsoft 365 Copilot.</p>
+      <p class="lead">A maioria das pessoas usa o Copilot como um botão dentro do Word ou do Outlook. Ele já faz muito mais: pesquisa com fontes citadas, analisa planilhas sem fórmula, guarda o contexto de um projeto num lugar só, roda tarefas sozinho toda semana e executa trabalhos inteiros com a sua confirmação. Este curso mostra tudo isso na prática.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#inscricao" data-link="inscricao">Quero me inscrever</a>
+        <a class="btn btn-ghost" href="#ementa">Ver a ementa</a>
+      </div>
+      <div class="facts">
+        <div class="fact"><b class="num">14</b><span>aulas</span></div>
+        <div class="fact"><b class="num">27 h</b><span>de carga horária</span></div>
+        <div class="fact"><b class="num">8</b><span>áreas nos exemplos</span></div>
+        <div class="fact"><b><span class="preencher">[modalidade]</span></b><span>formato</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ladder" aria-labelledby="ladder-t">
+    <div class="wrap">
+      <p class="eyebrow" id="ladder-t">O caminho do curso</p>
+      <ol>
+        <li style="--c: var(--m1); --step: 1"><b>Pedir bem</b><span>Licença, contexto, instruções e memória</span></li>
+        <li style="--c: var(--m2); --step: 2"><b>Pesquisar e analisar</b><span>Researcher e Analyst, com fontes e gráficos</span></li>
+        <li style="--c: var(--m3); --step: 3"><b>Organizar o trabalho</b><span>Workspaces, Pages, Teams e Outlook</span></li>
+        <li style="--c: var(--m4); --step: 4"><b>Automatizar e delegar</b><span>Tarefas agendadas e Copilot Cowork</span></li>
+        <li style="--c: var(--m5); --step: 5"><b>Construir agentes</b><span>Agent Builder, conectores, MCP e Copilot Studio</span></li>
+      </ol>
+      <div class="ends"><span>Você faz e o Copilot ajuda</span><span>O Copilot faz e você revisa</span></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="publico-t">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Para quem é</p>
+        <h2 id="publico-t">Para qualquer profissional que tenha o Copilot da Microsoft no trabalho</h2>
+        <p class="lead">De qualquer área e de qualquer nível. Não é preciso saber programar.</p>
+      </div>
+      <div class="audience">
+        <article><h3>Quem usa pouco o Copilot</h3><p>E quer ir além do chat e do Office.</p></article>
+        <article><h3>Quem já usa no dia a dia</h3><p>E quer conhecer Researcher, Workspaces, tarefas agendadas, Cowork e agentes.</p></article>
+        <article><h3>Quem lidera a adoção</h3><p>Numa área ou na empresa, e precisa saber o que cada licença permite, quanto custa e o que exige do TI.</p></article>
+      </div>
+      <div class="areas">
+        <span>Exemplos de</span>
+        <span class="chip">RH</span><span class="chip">Finanças</span><span class="chip">Jurídico</span><span class="chip">Vendas</span><span class="chip">Marketing</span><span class="chip">Operações</span><span class="chip">TI</span><span class="chip">Gestão</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="saber-t">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">O que você vai saber fazer</p>
+        <h2 id="saber-t">Uma habilidade nova por aula</h2>
+      </div>
+      <ol class="outcomes">
+        <li><span class="num">01</span><p>Saber o que a sua licença do Copilot permite e o que depende do administrador habilitar.</p></li>
+        <li><span class="num">02</span><p>Escrever pedidos e instruções que fazem o Copilot responder do jeito da sua função, e usar a memória com cuidado.</p></li>
+        <li><span class="num">03</span><p>Pedir uma pesquisa profunda ao Researcher e conferir as fontes citadas.</p></li>
+        <li><span class="num">04</span><p>Analisar uma planilha com o Analyst e tirar achados com gráficos, sem escrever fórmula.</p></li>
+        <li><span class="num">05</span><p>Montar um Copilot Workspace com os documentos, e-mails e reuniões de um projeto e trabalhar nele com colegas.</p></li>
+        <li><span class="num">06</span><p>Transformar respostas em documentos vivos com o Copilot Pages.</p></li>
+        <li><span class="num">07</span><p>Conduzir reuniões com o Facilitator no Teams e organizar a caixa de entrada no Outlook.</p></li>
+        <li><span class="num">08</span><p>Agendar tarefas que o Copilot roda sozinho toda semana.</p></li>
+        <li><span class="num">09</span><p>Delegar um trabalho inteiro ao Copilot Cowork e revisar o que ele entrega.</p></li>
+        <li><span class="num">10</span><p>Escolher agentes prontos na página Plugins e criar o seu no Agent Builder.</p></li>
+        <li><span class="num">11</span><p>Levar dados de fora do Microsoft 365 para o Copilot com conectores e MCP.</p></li>
+        <li><span class="num">12</span><p>Montar agentes com o Copilot Studio e entender quem aprova, quem paga e quem mantém cada um.</p></li>
+        <li><span class="num">13</span><p>Gerar documentos e apresentações com o Copilot no Word, Excel e PowerPoint.</p></li>
+        <li><span class="num">14</span><p>Juntar esses recursos num fluxo real da sua área e medir o tempo que ele economiza.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="dif-t">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">O que este curso tem de diferente</p>
+        <h2 id="dif-t">A maioria dos cursos ensina um aplicativo por vez. Este ensina o trabalho.</h2>
+      </div>
+      <div class="diffs">
+        <article><h3>Organizado por tipo de trabalho</h3><p>Pesquisar, analisar, organizar um projeto, automatizar e delegar. Word, Excel e PowerPoint ficam num módulo curto, no fim.</p></article>
+        <article><h3>Os recursos que quase ninguém ensina</h3><p>Researcher, Analyst, Copilot Workspaces, Pages, tarefas agendadas, Cowork, conectores e MCP.</p></article>
+        <article><h3>Qual agente vale construir</h3><p>Um método curto para achar o trabalho repetitivo da área e testar a ideia com colegas antes de construir.</p></article>
+        <article><h3>A licença explicada sem rodapé</h3><p>O que dá para fazer com o Copilot Chat incluído, com a licença paga e com créditos de uso, e o que cada recurso exige do TI.</p></article>
+        <article><h3>Para qualquer área</h3><p>Os exemplos cobrem oito áreas da empresa, e o projeto final é um fluxo real da sua.</p></article>
+        <article><h3>Em dia com o produto</h3><p>Nomes e caminhos conferidos na documentação oficial da Microsoft em novembro de 2026, já com Workspaces (antigo Notebooks), tarefas agendadas (antigos prompts agendados) e Researcher (que substituiu o Deep Research).</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="ementa" aria-labelledby="ementa-t">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Ementa</p>
+        <h2 id="ementa-t">7 módulos, 14 aulas, 27 horas</h2>
+        <p class="lead">Cada aula tem exposição, demonstração ao vivo e um exercício com um caso da sua área.</p>
+      </div>
+
+      <div class="hours" aria-hidden="true">
+        <div class="bar">
+          <div class="seg" style="--h: 4; --c: var(--m1)">1</div>
+          <div class="seg" style="--h: 4; --c: var(--m2)">2</div>
+          <div class="seg" style="--h: 5.5; --c: var(--m3)">3</div>
+          <div class="seg" style="--h: 3.5; --c: var(--m4)">4</div>
+          <div class="seg" style="--h: 6; --c: var(--m5)">5</div>
+          <div class="seg" style="--h: 2; --c: var(--m6)">6</div>
+          <div class="seg" style="--h: 2; --c: var(--m7)">7</div>
+        </div>
+        <div class="scale"><span>0 h</span><span>Horas por módulo</span><span>27 h</span></div>
+      </div>
+
+      <div class="modules">
+        <article class="module" style="--c: var(--m1)">
+          <header><h3><small>MÓDULO 1</small>Fundamentos</h3><span class="num">4 h</span></header>
+          <div class="lesson"><span class="n">Aula 1</span><div class="t"><b>Qual Copilot você tem</b><span>Copilot Chat, Microsoft 365 Copilot e Copilot Credits, e onde o Copilot aparece no dia a dia.</span></div><span class="h">2 h</span></div>
+          <div class="lesson"><span class="n">Aula 2</span><div class="t"><b>Contexto, instruções e memória</b><span>Como montar um bom pedido, instruções personalizadas para a sua função, memória e chat temporário.</span></div><span class="h">2 h</span></div>
+        </article>
+
+        <article class="module" style="--c: var(--m2)">
+          <header><h3><small>MÓDULO 2</small>Pesquisar e analisar</h3><span class="num">4 h</span></header>
+          <div class="lesson"><span class="n">Aula 3</span><div class="t"><b>Researcher</b><span>Relatórios com fontes citadas, juntando web e dados de trabalho, e como conferir as citações.</span></div><span class="h">2 h</span></div>
+          <div class="lesson"><span class="n">Aula 4</span><div class="t"><b>Analyst</b><span>Estatísticas, tendências e valores fora do padrão em Excel e CSV, com gráficos, sem fórmula.</span></div><span class="h">2 h</span></div>
+        </article>
+
+        <article class="module" style="--c: var(--m3)">
+          <header><h3><small>MÓDULO 3</small>Organizar o trabalho</h3><span class="num">5,5 h</span></header>
+          <div class="lesson"><span class="n">Aula 5</span><div class="t"><b>Copilot Workspaces</b><span>O contexto de um projeto num lugar só: documentos, e-mails e reuniões, com colegas convidados.</span></div><span class="h">2 h</span></div>
+          <div class="lesson"><span class="n">Aula 6</span><div class="t"><b>Copilot Pages</b><span>Respostas que viram documento vivo, editado em coautoria e exportado para Word ou PDF.</span></div><span class="h">1,5 h</span></div>
+          <div class="lesson"><span class="n">Aula 7</span><div class="t"><b>Copilot no Teams e no Outlook</b><span>Reuniões com o Facilitator (notas, pauta, tarefas no Planner) e triagem da caixa de entrada.</span></div><span class="h">2 h</span></div>
+        </article>
+
+        <article class="module" style="--c: var(--m4)">
+          <header><h3><small>MÓDULO 4</small>Automatizar e delegar</h3><span class="num">3,5 h</span></header>
+          <div class="lesson"><span class="n">Aula 8</span><div class="t"><b>Tarefas agendadas e Workflows</b><span>Pedidos que o Copilot roda sozinho toda semana e fluxos com IA no Teams.</span></div><span class="h">1,5 h</span></div>
+          <div class="lesson"><span class="n">Aula 9</span><div class="t"><b>Copilot Cowork</b><span>Delegar um trabalho inteiro, acompanhar, confirmar o que sai em seu nome e entender o custo por uso.</span></div><span class="h">2 h</span></div>
+        </article>
+
+        <article class="module" style="--c: var(--m5)">
+          <header><h3><small>MÓDULO 5</small>Agentes e conectores</h3><span class="num">6 h</span></header>
+          <div class="lesson"><span class="n">Aula 10</span><div class="t"><b>Agentes prontos e Agent Builder</b><span>A página Plugins, como escolher o agente certo e criar o seu com documentos do SharePoint.</span></div><span class="h">2 h</span></div>
+          <div class="lesson"><span class="n">Aula 11</span><div class="t"><b>Conectores e MCP</b><span>Levar dados de CRM, chamados, wiki e ERP para o Copilot, com conectores e servidores MCP.</span></div><span class="h">2 h</span></div>
+          <div class="lesson"><span class="n">Aula 12</span><div class="t"><b>Copilot Studio e governança</b><span>Agentes principais, filhos e conectados, publicação, custo em créditos e aprovação do administrador.</span></div><span class="h">2 h</span></div>
+        </article>
+
+        <article class="module" style="--c: var(--m6)">
+          <header><h3><small>MÓDULO 6</small>Office, o essencial</h3><span class="num">2 h</span></header>
+          <div class="lesson"><span class="n">Aula 13</span><div class="t"><b>Word, Excel e PowerPoint</b><span>Gerar documentos e apresentações com os agentes do Office e revisar com o Copilot no PowerPoint.</span></div><span class="h">2 h</span></div>
+        </article>
+
+        <article class="module" style="--c: var(--m7)">
+          <header><h3><small>MÓDULO 7</small>Projeto final</h3><span class="num">2 h</span></header>
+          <div class="lesson"><span class="n">Aula 14</span><div class="t"><b>Um fluxo real da sua área</b><span>Juntar workspace, agente, tarefa agendada e Cowork, apresentar o fluxo e o tempo que ele economiza.</span></div><span class="h">2 h</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="formato-t">
+    <div class="wrap two">
+      <div>
+        <p class="eyebrow">Formato</p>
+        <h2 id="formato-t">Toda aula segue o mesmo ritmo</h2>
+        <ol class="rhythm">
+          <li><span>1</span><p>Abertura com um problema do dia a dia</p></li>
+          <li><span>2</span><p>Dois tópicos curtos de exposição</p></li>
+          <li><span>3</span><p>Demonstração ao vivo</p></li>
+          <li><span>4</span><p>Exercício prático com um caso da sua área, às vezes em grupo</p></li>
+          <li><span>5</span><p>Fechamento com o que levar para o trabalho</p></li>
+        </ol>
+      </div>
+      <div>
+        <p class="eyebrow">Pré-requisitos</p>
+        <h2>O que você precisa ter</h2>
+        <ul class="reqs">
+          <li>Uma conta de trabalho do Microsoft 365 com acesso ao Copilot. Não é preciso saber programar.</li>
+          <li>Para aproveitar o curso inteiro, a licença paga do Microsoft 365 Copilot. Recursos como Researcher, Cowork e os agentes do Office exigem essa licença.</li>
+          <li>Alguns recursos vêm desligados por padrão e dependem do administrador da empresa, como o Cowork, que também cobra por uso em Copilot Credits.</li>
+          <li>As aulas 11 e 12 usam o Copilot Studio, que tem licença própria ou créditos.</li>
+        </ul>
+        <p class="note">Vale conferir com o TI antes do início. A aula 1 ajuda a mapear o que a sua conta tem.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="turma-t">
+    <div class="wrap two">
+      <div>
+        <p class="eyebrow">Informações da turma</p>
+        <h2 id="turma-t">Próxima turma</h2>
+        <table class="info">
+          <tbody>
+            <tr><th scope="row">Modalidade</th><td><span class="preencher">[online ao vivo, presencial ou gravado]</span></td></tr>
+            <tr><th scope="row">Datas e horários</th><td><span class="preencher">[a preencher]</span></td></tr>
+            <tr><th scope="row">Investimento</th><td><span class="preencher">[a preencher]</span></td></tr>
+            <tr><th scope="row">Certificado</th><td><span class="preencher">[tipo e quem emite]</span></td></tr>
+            <tr><th scope="row">Vagas por turma</th><td><span class="preencher">[a preencher]</span></td></tr>
+            <tr><th scope="row">Turmas fechadas para empresas</th><td><span class="preencher">[a preencher]</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="side">
+        <article>
+          <p class="eyebrow">Instrutor</p>
+          <h3><span class="preencher">[nome]</span></h3>
+          <p><span class="preencher">[mini bio do instrutor]</span></p>
+        </article>
+        <article>
+          <p class="eyebrow">Depoimentos</p>
+          <p><span class="preencher">[depoimentos, após a primeira turma]</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="inscricao" aria-labelledby="cta-t">
+    <div class="wrap">
+      <p class="eyebrow">Comece agora</p>
+      <h2 id="cta-t">O Copilot que você já tem pode fazer muito mais</h2>
+      <p>Em 27 horas, você aprende a pesquisar, analisar, organizar projetos, automatizar rotinas e delegar trabalho com ele, e sai com um fluxo da sua área funcionando.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#inscricao" data-link="inscricao">Quero me inscrever</a>
+        <span class="preencher">[link de inscrição]</span>
+      </div>
+      <small>Para turmas fechadas na sua empresa: <span class="preencher">[contato]</span></small>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Microsoft, Microsoft 365 e Copilot são marcas da Microsoft Corporation.</div>
+</footer>
+
+</body></html>
