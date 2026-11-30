@@ -11,13 +11,13 @@
 <meta property="og:url" content="https://alemdooffice.com.br/">
 <meta property="og:title" content="Copilot além do Office">
 <meta property="og:description" content="Do pedido ao trabalho delegado: pesquisa, análise, Workspaces, agentes e conectores no Microsoft 365 Copilot.">
-<!--
-  COMO PREENCHER ESTA PÁGINA
-  Todo campo que ainda falta está marcado com class="preencher".
-  Procure por "preencher" no arquivo e troque o texto entre colchetes.
-  O botão de inscrição aponta para #inscricao. Quando tiver o link real,
-  troque o href dos elementos com data-link="inscricao".
--->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zlwc3g7y72");
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,450;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
@@ -1082,6 +1082,30 @@
       btn.setAttribute('aria-expanded', next ? 'true' : 'false');
     });
   });
+
+  // ---- Tracking de cliques Hotmart + repasse de UTMs para src ----
+  (function(){
+    var params = new URLSearchParams(window.location.search);
+    var srcParts = [params.get('utm_source'), params.get('utm_medium'), params.get('utm_campaign')].filter(Boolean);
+    var hotmartSrc = srcParts.length ? srcParts.join('_') : '';
+    var ctas = document.querySelectorAll('[data-link="inscricao"]');
+    ctas.forEach(function(link, idx){
+      if (hotmartSrc) {
+        try {
+          var u = new URL(link.href);
+          u.searchParams.set('src', hotmartSrc);
+          link.href = u.toString();
+        } catch (err) {}
+      }
+      link.addEventListener('click', function(){
+        if (typeof window.clarity === 'function') {
+          window.clarity('set', 'cta_click', 'cta_' + (idx + 1));
+          if (hotmartSrc) window.clarity('set', 'origem_utm', hotmartSrc);
+          window.clarity('event', 'click_inscricao');
+        }
+      });
+    });
+  })();
 </script>
 </body>
 </html>
