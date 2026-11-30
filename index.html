@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Copilot além do Office</title>
-<meta name="description" content="Curso prático de Microsoft 365 Copilot para profissionais de qualquer área: pesquisa, análise, Workspaces, agentes, conectores e trabalho delegado.">
+<meta name="description" content="Curso prático de Microsoft 365 Copilot com o Método P.I.L.O.T.O.: pesquisa, análise, espaços de trabalho, automações, agentes e trabalho delegado para profissionais de qualquer área.">
 <link rel="canonical" href="https://alemdooffice.com.br/">
 <link rel="icon" type="image/png" href="assets/img/copilot.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://alemdooffice.com.br/">
-<meta property="og:title" content="Copilot além do Office">
-<meta property="og:description" content="Do pedido ao trabalho delegado: pesquisa, análise, Workspaces, agentes e conectores no Microsoft 365 Copilot.">
+<meta property="og:title" content="Copilot além do Office · Método P.I.L.O.T.O.">
+<meta property="og:description" content="Do pedido ao trabalho delegado com o Método P.I.L.O.T.O.: Preparar, Investigar, Ligar, Operar, Transferir e Orquestrar no Microsoft 365 Copilot.">
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -329,22 +329,31 @@
   .chat-tag.before{ background:var(--color-mist-gray); color:var(--color-slate-gray); }
   .chat-tag.after{ background:rgba(141,82,246,.12); color:#6833e6; }
 
-  /* ============ O CAMINHO DO CURSO (ESCADA) ============ */
+  /* ============ O MÉTODO P.I.L.O.T.O. ============ */
   .ladder-wrap{ margin-top:56px; }
-  .ladder-head{ display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; margin-bottom:18px; }
+  .ladder-head{ display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; margin-bottom:14px; }
   .ladder-ends{ display:flex; gap:10px; align-items:center; font-size:13px; color:var(--color-ash-gray); font-weight:500; }
+  .piloto-intro{ font-size:15.5px; color:var(--color-slate-gray); max-width:740px; line-height:1.6; margin-bottom:24px; }
   .ladder-grid{
     list-style:none; margin:0; padding:0;
-    display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:14px;
+    display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px;
   }
   .ladder-card{
-    padding:20px 18px; display:flex; flex-direction:column; gap:8px; min-width:0;
+    padding:22px 20px; display:flex; flex-direction:column; gap:10px; min-width:0;
   }
-  .ladder-bar{ height:5px; border-radius:999px; background:rgba(19,21,42,.07); overflow:hidden; margin-bottom:4px; }
-  .ladder-bar span{ display:block; height:100%; background:var(--c, var(--grad-brand)); border-radius:999px; width:calc(20% * var(--step)); }
-  .ladder-num{ font-size:11.5px; font-weight:600; letter-spacing:.06em; color:var(--c, var(--cp-violet)); text-transform:uppercase; }
-  .ladder-card b{ font-size:15.5px; font-weight:600; line-height:1.3; color:var(--color-ink-black); }
-  .ladder-card p{ font-size:13.5px; color:var(--color-slate-gray); line-height:1.45; }
+  .ladder-bar{ height:5px; border-radius:999px; background:rgba(19,21,42,.07); overflow:hidden; margin-bottom:2px; }
+  .ladder-bar span{ display:block; height:100%; background:var(--c, var(--grad-brand)); border-radius:999px; width:calc(16.666% * var(--step)); }
+  .piloto-top{ display:flex; align-items:center; gap:12px; }
+  .piloto-letter{
+    width:38px; height:38px; border-radius:11px; flex:none;
+    display:grid; place-items:center;
+    font-size:19px; font-weight:800; color:#fff;
+    background:var(--c, var(--grad-brand));
+    box-shadow:0 6px 14px -6px var(--c, rgba(141,82,246,.45));
+  }
+  .ladder-num{ font-size:11.5px; font-weight:600; letter-spacing:.06em; color:var(--c, var(--cp-violet)); text-transform:uppercase; display:block; }
+  .ladder-card b{ font-size:16.5px; font-weight:600; line-height:1.25; color:var(--color-ink-black); display:block; }
+  .ladder-card p{ font-size:14px; color:var(--color-slate-gray); line-height:1.5; }
 
   /* ============ AUDIENCE & AREAS ============ */
   .testigrid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:44px; }
@@ -382,6 +391,11 @@
   .badge-new{
     background:var(--grad-brand); color:#fff; font-size:10.5px; font-weight:600;
     letter-spacing:.07em; text-transform:uppercase; padding:3px 10px; border-radius:var(--radius-buttons);
+  }
+  .badge-piloto{
+    background:rgba(141,82,246,.10); color:#4a26b8; border:1px solid rgba(141,82,246,.22);
+    font-size:11px; font-weight:600; letter-spacing:.04em;
+    padding:3px 10px; border-radius:var(--radius-buttons); white-space:nowrap;
   }
   .modcard h3{ font-size:18px; font-weight:600; }
   .modlessons{ list-style:none; margin:6px 0 0; padding:0; display:flex; flex-direction:column; gap:12px; }
@@ -502,15 +516,15 @@
   <header class="hero">
     <div class="container hero-grid">
       <div data-reveal>
-        <span class="eyebrow">Curso de Microsoft 365 Copilot</span>
+        <span class="eyebrow">Curso de Microsoft 365 Copilot · Método P.I.L.O.T.O.</span>
         <h1>Copilot <span class="accent">além do Office</span></h1>
-        <p class="hero-sub">Do pedido ao trabalho delegado: <span class="highlight">pesquisa, análise, Workspaces, agentes e conectores</span> no Microsoft 365 Copilot.</p>
+        <p class="hero-sub">Do pedido ao trabalho delegado com o <span class="highlight">Método P.I.L.O.T.O.</span>: assuma o comando de pesquisas, análises, espaços de trabalho, automações e agentes no Microsoft 365 Copilot.</p>
 
         <div class="hero-badges">
-          <span class="pill"><b class="num">7</b> módulos</span>
-          <span class="pill"><b class="num">14</b> aulas</span>
+          <span class="pill"><b class="num">6</b> etapas do Método P.I.L.O.T.O.</span>
+          <span class="pill"><b class="num">7</b> módulos · <b class="num">14</b> aulas</span>
           <span class="pill"><b class="num">8</b> áreas nos exemplos</span>
-          <span class="pill"><b>Online</b> gravado na Hotmart</span>
+          <span class="pill"><b>On-line</b> gravado na Hotmart</span>
         </div>
 
         <div class="hero-cta">
@@ -518,7 +532,7 @@
             Quero me inscrever
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a href="#ementa" class="btn btn-ghost">Ver a ementa</a>
+          <a href="#metodo" class="btn btn-ghost">Conhecer o Método P.I.L.O.T.O.</a>
         </div>
       </div>
 
@@ -550,7 +564,7 @@
     </div>
   </header>
 
-  <!-- ============ BLOCO 2 — IDENTIFICAÇÃO + O CAMINHO DO CURSO ============ -->
+  <!-- ============ BLOCO 2 — IDENTIFICAÇÃO + MÉTODO P.I.L.O.T.O. ============ -->
   <section class="section-tight" id="caminho">
     <div class="container">
       <div class="split">
@@ -574,17 +588,17 @@
             </div>
             <div>
               <span class="chat-tag after">Além do Office</span>
-              <div class="chat-bubble"><strong>Researcher</strong> com fontes citadas, <strong>Analyst</strong> sem fórmula, <strong>Workspaces</strong> com o contexto do projeto, tarefas agendadas toda semana e <strong>Copilot Cowork</strong> executando trabalhos inteiros com a sua confirmação.</div>
+              <div class="chat-bubble"><strong>Pesquisador</strong> com fontes citadas, <strong>Analista</strong> sem fórmula, <strong>Espaços de Trabalho</strong> com o contexto do projeto, tarefas agendadas toda semana e <strong>delegação assistida</strong> executando trabalhos inteiros com a sua confirmação.</div>
             </div>
           </div>
         </div>
       </div>
 
-      <div class="ladder-wrap" data-reveal>
+      <div class="ladder-wrap" id="metodo" data-reveal>
         <div class="ladder-head">
           <div>
-            <span class="eyebrow">O caminho do curso</span>
-            <h3 style="font-size:22px;font-weight:500">Do pedido ao trabalho delegado</h3>
+            <span class="eyebrow">O Método P.I.L.O.T.O.</span>
+            <h3 style="font-size:clamp(22px,2.4vw,28px);font-weight:500">O Copilot só entrega de verdade quando você assume o papel de piloto</h3>
           </div>
           <div class="ladder-ends">
             <span>Você faz e o Copilot ajuda</span>
@@ -592,36 +606,73 @@
             <span>O Copilot faz e você revisa</span>
           </div>
         </div>
+        <p class="piloto-intro">Em vez de ensinar um aplicativo por vez, o <strong>Método P.I.L.O.T.O.</strong> segue a ordem real do trabalho: primeiro você domina o contexto, depois coloca o Copilot para executar sob a sua supervisão.</p>
         <ol class="ladder-grid">
           <li class="card ladder-card" style="--step:1; --c:#1bb978">
             <div class="ladder-bar"><span></span></div>
-            <span class="ladder-num">Etapa 01</span>
-            <b>Pedir bem</b>
-            <p>Licença, contexto, instruções e memória</p>
+            <div class="piloto-top">
+              <span class="piloto-letter" aria-hidden="true">P</span>
+              <div>
+                <span class="ladder-num">Etapa 01</span>
+                <b>Preparar</b>
+              </div>
+            </div>
+            <p>Mapear a licença, dar contexto claro, criar instruções personalizadas e usar a memória com critério.</p>
           </li>
           <li class="card ladder-card" style="--step:2; --c:#0f8ef0">
             <div class="ladder-bar"><span></span></div>
-            <span class="ladder-num">Etapa 02</span>
-            <b>Pesquisar e analisar</b>
-            <p>Researcher e Analyst, com fontes e gráficos</p>
+            <div class="piloto-top">
+              <span class="piloto-letter" aria-hidden="true">I</span>
+              <div>
+                <span class="ladder-num">Etapa 02</span>
+                <b>Investigar</b>
+              </div>
+            </div>
+            <p>Fazer pesquisas profundas com fontes citadas no Pesquisador e analisar planilhas sem fórmula no Analista.</p>
           </li>
           <li class="card ladder-card" style="--step:3; --c:#464feb">
             <div class="ladder-bar"><span></span></div>
-            <span class="ladder-num">Etapa 03</span>
-            <b>Organizar o trabalho</b>
-            <p>Workspaces, Pages, Teams e Outlook</p>
+            <div class="piloto-top">
+              <span class="piloto-letter" aria-hidden="true">L</span>
+              <div>
+                <span class="ladder-num">Etapa 03</span>
+                <b>Ligar o trabalho</b>
+              </div>
+            </div>
+            <p>Reunir documentos, e-mails, reuniões, Páginas do Copilot e colegas no mesmo Espaço de Trabalho.</p>
           </li>
           <li class="card ladder-card" style="--step:4; --c:#8d52f6">
             <div class="ladder-bar"><span></span></div>
-            <span class="ladder-num">Etapa 04</span>
-            <b>Automatizar e delegar</b>
-            <p>Tarefas agendadas e Copilot Cowork</p>
+            <div class="piloto-top">
+              <span class="piloto-letter" aria-hidden="true">O</span>
+              <div>
+                <span class="ladder-num">Etapa 04</span>
+                <b>Operar no automático</b>
+              </div>
+            </div>
+            <p>Configurar tarefas agendadas e fluxos de trabalho semanais que rodam sozinhos na sua rotina.</p>
           </li>
-          <li class="card ladder-card" style="--step:5; --c:#e24a8f">
+          <li class="card ladder-card" style="--step:5; --c:#c245d6">
             <div class="ladder-bar"><span></span></div>
-            <span class="ladder-num">Etapa 05</span>
-            <b>Construir agentes</b>
-            <p>Agent Builder, conectores, MCP e Copilot Studio</p>
+            <div class="piloto-top">
+              <span class="piloto-letter" aria-hidden="true">T</span>
+              <div>
+                <span class="ladder-num">Etapa 05</span>
+                <b>Transferir entregas</b>
+              </div>
+            </div>
+            <p>Delegar trabalhos inteiros com o Copilot Cowork e apenas revisar antes de sair em seu nome.</p>
+          </li>
+          <li class="card ladder-card" style="--step:6; --c:#e24a8f">
+            <div class="ladder-bar"><span></span></div>
+            <div class="piloto-top">
+              <span class="piloto-letter" aria-hidden="true">O</span>
+              <div>
+                <span class="ladder-num">Etapa 06</span>
+                <b>Orquestrar agentes</b>
+              </div>
+            </div>
+            <p>Criar agentes próprios no Construtor de Agentes, conectar sistemas externos e rodar o fluxo real da sua área.</p>
           </li>
         </ol>
       </div>
@@ -648,11 +699,11 @@
 
         <article class="card audience-card" data-reveal>
           <div class="audience-icons">
-            <span class="app-tile"><img decoding="async" src="assets/img/loop.png" alt="Workspaces e Pages" style="width:32px;height:32px"></span>
-            <span class="app-tile"><img decoding="async" src="assets/img/power-automate.png" alt="Workflows" style="width:30px;height:30px"></span>
+            <span class="app-tile"><img decoding="async" src="assets/img/loop.png" alt="Espaços de Trabalho e Páginas" style="width:32px;height:32px"></span>
+            <span class="app-tile"><img decoding="async" src="assets/img/power-automate.png" alt="Fluxos de Trabalho" style="width:30px;height:30px"></span>
           </div>
           <h3>Quem já usa no dia a dia</h3>
-          <p>E quer conhecer Researcher, Workspaces, tarefas agendadas, Cowork e agentes.</p>
+          <p>E quer dominar Pesquisador, Espaços de Trabalho, tarefas agendadas, delegação assistida e agentes.</p>
         </article>
 
         <article class="card audience-card" data-reveal>
@@ -695,19 +746,19 @@
 
       <div class="grid4">
         <article class="card paincard" data-reveal>
-          <span class="app-tile"><img decoding="async" src="assets/img/copilot.png" alt="Copilot" style="width:26px;height:26px"></span>
-          <h3>Organizado por tipo de trabalho</h3>
-          <p>Pesquisar, analisar, organizar um projeto, automatizar e delegar. Word, Excel e PowerPoint ficam num módulo curto, no fim.</p>
+          <span class="app-tile"><img decoding="async" src="assets/img/copilot.png" alt="Método P.I.L.O.T.O." style="width:26px;height:26px"></span>
+          <h3>Guiado pelo Método P.I.L.O.T.O.</h3>
+          <p>Em vez de ensinar um aplicativo por vez, seguimos 6 etapas práticas: Preparar, Investigar, Ligar, Operar, Transferir e Orquestrar. Word, Excel e PowerPoint ficam num módulo curto, no fim.</p>
         </article>
 
         <article class="card paincard" data-reveal>
-          <span class="app-tile"><img decoding="async" src="assets/img/loop.png" alt="Workspaces e Pages" style="width:32px;height:32px"></span>
+          <span class="app-tile"><img decoding="async" src="assets/img/loop.png" alt="Espaços de Trabalho e Páginas" style="width:32px;height:32px"></span>
           <h3>Os recursos que quase ninguém ensina</h3>
-          <p>Researcher, Analyst, Copilot Workspaces, Pages, tarefas agendadas, Cowork, conectores e MCP.</p>
+          <p>Pesquisador, Analista, Espaços de Trabalho, Páginas do Copilot, tarefas agendadas, Copilot Cowork, conectores e servidores MCP.</p>
         </article>
 
         <article class="card paincard" data-reveal>
-          <span class="app-tile"><img decoding="async" src="assets/img/power-automate.png" alt="Workflows e Agentes" style="width:30px;height:30px"></span>
+          <span class="app-tile"><img decoding="async" src="assets/img/power-automate.png" alt="Fluxos e Agentes" style="width:30px;height:30px"></span>
           <h3>Qual agente vale construir</h3>
           <p>Um método curto para achar o trabalho repetitivo da área e testar a ideia com colegas antes de construir.</p>
         </article>
@@ -715,7 +766,7 @@
         <article class="card paincard" data-reveal>
           <span class="app-tile"><img decoding="async" src="assets/img/outlook.png" alt="Licenças" style="width:30px;height:30px"></span>
           <h3>A licença explicada sem rodapé</h3>
-          <p>O que dá para fazer com o Copilot Chat incluído, com a licença paga e com créditos de uso, e o que cada recurso exige do TI.</p>
+          <p>O que dá para fazer com o Chat do Copilot incluído, com a licença paga e com créditos de uso, e o que cada recurso exige do TI.</p>
         </article>
 
         <article class="card paincard" data-reveal>
@@ -727,7 +778,7 @@
         <article class="card paincard" data-reveal>
           <span class="app-tile"><img decoding="async" src="assets/img/excel.png" alt="Em dia com o produto" style="width:32px;height:32px"></span>
           <h3>Em dia com o produto</h3>
-          <p>Nomes e caminhos conferidos na documentação oficial da Microsoft em novembro de 2026, já com Workspaces (antigo Notebooks), tarefas agendadas (antigos prompts agendados) e Researcher (que substituiu o Deep Research).</p>
+          <p>Nomes e caminhos conferidos na documentação oficial da Microsoft em novembro de 2026, já com Espaços de Trabalho (antigos Blocos de Anotações), tarefas agendadas e o Pesquisador (que substituiu a Pesquisa Profunda).</p>
         </article>
       </div>
     </div>
@@ -747,12 +798,13 @@
         <article class="card modcard" data-reveal>
           <div class="modhead">
             <span class="modnum">Módulo 01</span>
+            <span class="badge-piloto">P · Preparar</span>
           </div>
           <h3>Fundamentos</h3>
           <ul class="modlessons">
             <li>
               <span class="lesson-num">Aula 1</span>
-              <div class="lesson-body"><strong>Qual Copilot você tem</strong><span>Copilot Chat, Microsoft 365 Copilot e Copilot Credits, e onde o Copilot aparece no dia a dia.</span></div>
+              <div class="lesson-body"><strong>Qual Copilot você tem</strong><span>Chat do Copilot, Microsoft 365 Copilot e Créditos do Copilot, e onde o Copilot aparece no dia a dia.</span></div>
             </li>
             <li>
               <span class="lesson-num">Aula 2</span>
@@ -768,20 +820,21 @@
         <article class="card modcard" data-reveal>
           <div class="modhead">
             <span class="modnum">Módulo 02</span>
+            <span class="badge-piloto">I · Investigar</span>
           </div>
           <h3>Pesquisar e analisar</h3>
           <ul class="modlessons">
             <li>
               <span class="lesson-num">Aula 3</span>
-              <div class="lesson-body"><strong>Researcher</strong><span>Relatórios com fontes citadas, juntando web e dados de trabalho, e como conferir as citações.</span></div>
+              <div class="lesson-body"><strong>Pesquisador</strong><span>Relatórios com fontes citadas, juntando web e dados de trabalho, e como conferir as citações.</span></div>
             </li>
             <li>
               <span class="lesson-num">Aula 4</span>
-              <div class="lesson-body"><strong>Analyst</strong><span>Estatísticas, tendências e valores fora do padrão em Excel e CSV, com gráficos, sem fórmula.</span></div>
+              <div class="lesson-body"><strong>Analista</strong><span>Estatísticas, tendências e valores fora do padrão em Excel e CSV, com gráficos, sem fórmula.</span></div>
             </li>
           </ul>
           <div class="modtools">
-            <span class="app-tile sm"><img decoding="async" src="assets/img/copilot.png" alt="Researcher e Analyst" style="width:20px;height:20px"></span>
+            <span class="app-tile sm"><img decoding="async" src="assets/img/copilot.png" alt="Pesquisador e Analista" style="width:20px;height:20px"></span>
             <span class="app-tile sm"><img decoding="async" src="assets/img/excel.png" alt="Excel" style="width:25px;height:25px"></span>
           </div>
         </article>
@@ -790,24 +843,25 @@
         <article class="card modcard" data-reveal>
           <div class="modhead">
             <span class="modnum">Módulo 03</span>
+            <span class="badge-piloto">L · Ligar</span>
           </div>
           <h3>Organizar o trabalho</h3>
           <ul class="modlessons">
             <li>
               <span class="lesson-num">Aula 5</span>
-              <div class="lesson-body"><strong>Copilot Workspaces</strong><span>O contexto de um projeto num lugar só: documentos, e-mails e reuniões, com colegas convidados.</span></div>
+              <div class="lesson-body"><strong>Espaços de Trabalho do Copilot</strong><span>O contexto de um projeto num lugar só: documentos, e-mails e reuniões, com colegas convidados.</span></div>
             </li>
             <li>
               <span class="lesson-num">Aula 6</span>
-              <div class="lesson-body"><strong>Copilot Pages</strong><span>Respostas que viram documento vivo, editado em coautoria e exportado para Word ou PDF.</span></div>
+              <div class="lesson-body"><strong>Páginas do Copilot</strong><span>Respostas que viram documento vivo, editado em coautoria e exportado para Word ou PDF.</span></div>
             </li>
             <li>
               <span class="lesson-num">Aula 7</span>
-              <div class="lesson-body"><strong>Copilot no Teams e no Outlook</strong><span>Reuniões com o Facilitator (notas, pauta, tarefas no Planner) e triagem da caixa de entrada.</span></div>
+              <div class="lesson-body"><strong>Copilot no Teams e no Outlook</strong><span>Reuniões com o Facilitador (notas, pauta, tarefas no Planner) e triagem da caixa de entrada.</span></div>
             </li>
           </ul>
           <div class="modtools">
-            <span class="app-tile sm"><img decoding="async" src="assets/img/loop.png" alt="Pages e Workspaces" style="width:26px;height:26px"></span>
+            <span class="app-tile sm"><img decoding="async" src="assets/img/loop.png" alt="Páginas e Espaços de Trabalho" style="width:26px;height:26px"></span>
             <span class="app-tile sm"><img decoding="async" src="assets/img/teams.png" alt="Teams" style="width:25px;height:25px"></span>
             <span class="app-tile sm"><img decoding="async" src="assets/img/outlook.png" alt="Outlook" style="width:24px;height:24px"></span>
             <span class="app-tile sm"><img decoding="async" src="assets/img/planner.png" alt="Planner" style="width:26px;height:26px"></span>
@@ -817,13 +871,14 @@
         <!-- Módulo 4 -->
         <article class="card modcard modcard-featured" data-reveal>
           <div class="modhead">
-            <div class="modhead-left"><span class="modnum">Módulo 04</span><span class="badge-new">Delegação</span></div>
+            <span class="modnum">Módulo 04</span>
+            <span class="badge-new">O + T · Operar e Transferir</span>
           </div>
           <h3>Automatizar e delegar</h3>
           <ul class="modlessons">
             <li>
               <span class="lesson-num">Aula 8</span>
-              <div class="lesson-body"><strong>Tarefas agendadas e Workflows</strong><span>Pedidos que o Copilot roda sozinho toda semana e fluxos com IA no Teams.</span></div>
+              <div class="lesson-body"><strong>Tarefas agendadas e Fluxos de Trabalho</strong><span>Pedidos que o Copilot roda sozinho toda semana e fluxos com IA no Teams.</span></div>
             </li>
             <li>
               <span class="lesson-num">Aula 9</span>
@@ -831,7 +886,7 @@
             </li>
           </ul>
           <div class="modtools">
-            <span class="app-tile sm"><img decoding="async" src="assets/img/power-automate.png" alt="Workflows" style="width:25px;height:25px"></span>
+            <span class="app-tile sm"><img decoding="async" src="assets/img/power-automate.png" alt="Fluxos de Trabalho" style="width:25px;height:25px"></span>
             <span class="app-tile sm"><img decoding="async" src="assets/img/teams.png" alt="Teams" style="width:25px;height:25px"></span>
             <span class="app-tile sm"><img decoding="async" src="assets/img/copilot.png" alt="Copilot Cowork" style="width:20px;height:20px"></span>
           </div>
@@ -840,13 +895,14 @@
         <!-- Módulo 5 -->
         <article class="card modcard modcard-featured" data-reveal>
           <div class="modhead">
-            <div class="modhead-left"><span class="modnum">Módulo 05</span><span class="badge-new">Agentes</span></div>
+            <span class="modnum">Módulo 05</span>
+            <span class="badge-new">O · Orquestrar</span>
           </div>
           <h3>Agentes e conectores</h3>
           <ul class="modlessons">
             <li>
               <span class="lesson-num">Aula 10</span>
-              <div class="lesson-body"><strong>Agentes prontos e Agent Builder</strong><span>A página Plugins, como escolher o agente certo e criar o seu com documentos do SharePoint.</span></div>
+              <div class="lesson-body"><strong>Agentes prontos e Construtor de Agentes</strong><span>A página de Plug-ins, como escolher o agente certo e criar o seu com documentos do SharePoint.</span></div>
             </li>
             <li>
               <span class="lesson-num">Aula 11</span>
@@ -867,6 +923,7 @@
         <article class="card modcard modcard-wide" data-reveal>
           <div class="modhead">
             <span class="modnum">Módulo 06</span>
+            <span class="badge-piloto">Apoio · Aplicativos</span>
           </div>
           <h3>Office, o essencial</h3>
           <ul class="modlessons">
@@ -886,17 +943,18 @@
         <article class="card modcard modcard-wide" data-reveal>
           <div class="modhead">
             <span class="modnum">Módulo 07</span>
+            <span class="badge-piloto">P.I.L.O.T.O. na prática</span>
           </div>
           <h3>Projeto final</h3>
           <ul class="modlessons">
             <li>
               <span class="lesson-num">Aula 14</span>
-              <div class="lesson-body"><strong>Um fluxo real da sua área</strong><span>Juntar workspace, agente, tarefa agendada e Cowork, apresentar o fluxo e o tempo que ele economiza.</span></div>
+              <div class="lesson-body"><strong>Um fluxo real da sua área</strong><span>Juntar espaço de trabalho, agente, tarefa agendada e Copilot Cowork, apresentar o fluxo e o tempo que ele economiza.</span></div>
             </li>
           </ul>
           <div class="modtools">
             <span class="app-tile sm"><img decoding="async" src="assets/img/copilot.png" alt="Copilot" style="width:20px;height:20px"></span>
-            <span class="app-tile sm"><img decoding="async" src="assets/img/loop.png" alt="Workspaces" style="width:26px;height:26px"></span>
+            <span class="app-tile sm"><img decoding="async" src="assets/img/loop.png" alt="Espaços de Trabalho" style="width:26px;height:26px"></span>
             <span class="app-tile sm"><img decoding="async" src="assets/img/power-automate.png" alt="Fluxo" style="width:25px;height:25px"></span>
           </div>
         </article>
@@ -916,14 +974,14 @@
         <div class="deliver-grid">
           <div class="deliver-item"><span class="check">01</span><span class="txt">Saber o que a sua licença do Copilot permite e o que depende do administrador habilitar.</span></div>
           <div class="deliver-item"><span class="check">02</span><span class="txt">Escrever pedidos e instruções que fazem o Copilot responder do jeito da sua função, e usar a memória com cuidado.</span></div>
-          <div class="deliver-item"><span class="check">03</span><span class="txt">Pedir uma pesquisa profunda ao Researcher e conferir as fontes citadas.</span></div>
-          <div class="deliver-item"><span class="check">04</span><span class="txt">Analisar uma planilha com o Analyst e tirar achados com gráficos, sem escrever fórmula.</span></div>
-          <div class="deliver-item"><span class="check">05</span><span class="txt">Montar um Copilot Workspace com os documentos, e-mails e reuniões de um projeto e trabalhar nele com colegas.</span></div>
-          <div class="deliver-item"><span class="check">06</span><span class="txt">Transformar respostas em documentos vivos com o Copilot Pages.</span></div>
-          <div class="deliver-item"><span class="check">07</span><span class="txt">Conduzir reuniões com o Facilitator no Teams e organizar a caixa de entrada no Outlook.</span></div>
+          <div class="deliver-item"><span class="check">03</span><span class="txt">Pedir uma pesquisa profunda ao Pesquisador e conferir as fontes citadas.</span></div>
+          <div class="deliver-item"><span class="check">04</span><span class="txt">Analisar uma planilha com o Analista e tirar achados com gráficos, sem escrever fórmula.</span></div>
+          <div class="deliver-item"><span class="check">05</span><span class="txt">Montar um Espaço de Trabalho do Copilot com os documentos, e-mails e reuniões de um projeto e trabalhar nele com colegas.</span></div>
+          <div class="deliver-item"><span class="check">06</span><span class="txt">Transformar respostas em documentos vivos com as Páginas do Copilot.</span></div>
+          <div class="deliver-item"><span class="check">07</span><span class="txt">Conduzir reuniões com o Facilitador no Teams e organizar a caixa de entrada no Outlook.</span></div>
           <div class="deliver-item"><span class="check">08</span><span class="txt">Agendar tarefas que o Copilot roda sozinho toda semana.</span></div>
           <div class="deliver-item"><span class="check">09</span><span class="txt">Delegar um trabalho inteiro ao Copilot Cowork e revisar o que ele entrega.</span></div>
-          <div class="deliver-item"><span class="check">10</span><span class="txt">Escolher agentes prontos na página Plugins e criar o seu no Agent Builder.</span></div>
+          <div class="deliver-item"><span class="check">10</span><span class="txt">Escolher agentes prontos na página de Plug-ins e criar o seu no Construtor de Agentes.</span></div>
           <div class="deliver-item"><span class="check">11</span><span class="txt">Levar dados de fora do Microsoft 365 para o Copilot com conectores e MCP.</span></div>
           <div class="deliver-item"><span class="check">12</span><span class="txt">Montar agentes com o Copilot Studio e entender quem aprova, quem paga e quem mantém cada um.</span></div>
           <div class="deliver-item"><span class="check">13</span><span class="txt">Gerar documentos e apresentações com o Copilot no Word, Excel e PowerPoint.</span></div>
@@ -941,7 +999,8 @@
           <span class="eyebrow">Inscrições abertas</span>
           <h2 class="h2" style="font-size:clamp(28px,3vw,38px)">Copilot além do Office</h2>
           <ul class="offer-meta">
-            <li><strong>Modalidade</strong><span>Online gravado na Hotmart</span></li>
+            <li><strong>Método</strong><span>Método P.I.L.O.T.O. (6 etapas práticas)</span></li>
+            <li><strong>Modalidade</strong><span>On-line gravado na Hotmart</span></li>
             <li><strong>Acesso</strong><span>Acesso imediato após a confirmação</span></li>
             <li><strong>Garantia</strong><span>7 dias de garantia incondicional</span></li>
             <li><strong>Certificado</strong><span>Certificado de conclusão via Hotmart</span></li>
@@ -972,9 +1031,9 @@
           <img decoding="async" src="assets/img/copilot.png" alt="">
         </span>
         <div>
-          <span class="eyebrow">Comece agora</span>
-          <h2 class="h2" style="font-size:clamp(24px,2.6vw,30px)">O Copilot que você já tem <span class="highlight">pode fazer muito mais</span></h2>
-          <p class="lede" style="margin-top:10px">Você aprende a pesquisar, analisar, organizar projetos, automatizar rotinas e delegar trabalho com ele, e sai com um fluxo da sua área funcionando.</p>
+          <span class="eyebrow">Comece agora · Método P.I.L.O.T.O.</span>
+          <h2 class="h2" style="font-size:clamp(24px,2.6vw,30px)">Assuma o comando do Copilot que <span class="highlight">você já tem</span></h2>
+          <p class="lede" style="margin-top:10px">Com o Método P.I.L.O.T.O., você aprende a preparar, investigar, ligar projetos, operar no automático, transferir entregas e orquestrar agentes — e sai com um fluxo real da sua área funcionando.</p>
           <a href="https://pay.hotmart.com/N108733691E" target="_blank" rel="noopener noreferrer" data-link="inscricao" class="btn btn-gradient" style="margin-top:24px">Quero me inscrever</a>
         </div>
       </div>
@@ -1001,7 +1060,7 @@
             Qual licença do Copilot eu preciso ter?
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
           </button>
-          <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">Você precisa de uma conta de trabalho do Microsoft 365 com acesso ao Copilot. Para aproveitar o curso inteiro — incluindo Researcher, Cowork e os agentes do Office — é necessária a licença paga do Microsoft 365 Copilot. As aulas 11 e 12 usam o Copilot Studio, que tem licença própria ou créditos.</p></div></div>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">Você precisa de uma conta de trabalho do Microsoft 365 com acesso ao Copilot. Para aproveitar o curso inteiro — incluindo Pesquisador, Copilot Cowork e os agentes do Office — é necessária a licença paga do Microsoft 365 Copilot. As aulas 11 e 12 usam o Copilot Studio, que tem licença própria ou créditos.</p></div></div>
         </div>
 
         <div class="faq-item" data-open="false">
@@ -1009,7 +1068,7 @@
             E se algum recurso estiver desligado pelo TI da minha empresa?
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
           </button>
-          <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">Alguns recursos vêm desligados por padrão e dependem do administrador, como o Cowork (que cobra por uso em Copilot Credits). Vale conferir com o TI antes do início, e a aula 1 ajuda a mapear exatamente o que a sua conta tem.</p></div></div>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">Alguns recursos vêm desligados por padrão e dependem do administrador, como o Copilot Cowork (que cobra por uso em Créditos do Copilot). Vale conferir com o TI antes do início, e a aula 1 ajuda a mapear exatamente o que a sua conta tem.</p></div></div>
         </div>
 
         <div class="faq-item" data-open="false">
